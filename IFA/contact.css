@@ -1,0 +1,139 @@
+body{
+    font-family: 'Noto Serif Thai', sans-serif;        
+}
+
+.contact-section{
+    text-align: center;
+    font-size: 2rem;
+    color: #444;
+    background: rgba(225,51, 153, .05);
+}
+
+.contact-section span{
+    color:#e84393;
+}
+
+.Contact-form{
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 3rem;
+    background: #f9f9f9;
+    border-radius: .5rem;
+    box-shadow: 0.5rem 1rem rgba(0,0,0,.1);
+}
+
+.input-group {
+    margin-bottom: 2rem;
+}
+
+.Contact-form label{
+    font-size: 1.8rem;
+    color: #444;
+    text-transform: capitalize;
+    display: block;
+    margin-bottom: .5rem;
+}
+
+.Contact-form h1{
+    font-size: 1.8rem;
+    color: #444;
+    text-transform: capitalize;
+    display: block;
+    margin-bottom: .5rem;
+}
+
+.Contact-form h2{
+    margin: 0;
+    padding: 0;
+    font-size: 1.8rem;
+    color: #444;
+    text-transform: capitalize;
+    display: block;
+    margin-bottom: .5rem;
+}
+
+.Contact-form p{
+    color: #444;
+    font-style: italic;
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+}
+
+.Contact-form .box {
+    width: 100%;
+    padding: 1.2rem;
+    font-size: 1.6rem;
+    font-family: 'Noto Serif Thai', sans-serif; 
+    color: #333;
+    border: .1rem solid rgba(0,0,0,.1);
+    border-radius: .5rem;
+    outline: none;
+    background: #fff;
+    transition: all .2s linear;
+}
+
+.Contact-form .box:focus {
+    border-color: #e84393;
+}
+
+.contact-form .phone-box {
+    display: flex;
+    gap: 1rem;
+}
+
+.contact-form .phone-box select {
+    width: 10rem;
+    flex-shrink: 0;
+}
+
+.contact-form textarea {
+    height: 15rem;
+    resize: none;
+}
+
+.instagram-links ,
+.facebook-link ,
+.twitter-link{
+    padding: 0;
+    margin-top: 1rem;
+}
+
+.instagram-links li, 
+.facebook-link li,
+.twitter-link li{
+    margin-bottom: .5rem;
+}
+
+.instagram-links a,
+.facebook-link a,
+.twitter-link a{
+    font-size: 1.6rem;
+    color: #e84393; 
+    text-decoration: none;
+    transition: all .2s linear;
+}
+
+.instagram-links a:hover,
+.facebook-link a:hover,
+.twitter-link a:hov{
+    color: #333;
+    text-decoration: underline;
+}
+
+.Contact-form .btn {
+    width: 100%;
+    padding: 1.2rem;
+    background: #333;
+    color: #fff;
+    font-size: 1.8rem;
+    border-radius: .5rem;
+    cursor: pointer;
+    text-transform: capitalize;
+    transition: background .3s linear;
+}
+
+.Contact-form .btn:hover {
+    background: #e84393;
+}
+
